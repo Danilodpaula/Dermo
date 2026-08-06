@@ -5,22 +5,23 @@ export const GlobalStyles = createGlobalStyle`
     --text: #000;
     --text-h: #000;
     --bg: #fff;
-    --border: rgba(0, 0, 0, 0.25);
-    --code-bg: rgba(0, 0, 0, 0.25);
+    --border: rgba(0, 0, 0, 0.15);
+    --muted: rgba(0, 0, 0, 0.15);
+    --code-bg: rgba(0, 0, 0, 0.15);
     --accent: #000;
-    --accent-bg: rgba(0, 0, 0, 0.25);
-    --accent-border: rgba(0, 0, 0, 0.25);
-    --social-bg: rgba(0, 0, 0, 0.25);
+    --accent-bg: rgba(0, 0, 0, 0.15);
+    --accent-border: rgba(0, 0, 0, 0.15);
+    --social-bg: rgba(0, 0, 0, 0.15);
     --shadow:
-      rgba(0, 0, 0, 0.25) 0 10px 15px -3px,
-      rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
+      rgba(0, 0, 0, 0.15) 0 10px 15px -3px,
+      rgba(0, 0, 0, 0.15) 0 4px 6px -2px;
 
     --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
     --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
     --mono: ui-monospace, Consolas, monospace;
 
     font: 18px/145% var(--sans);
-    letter-spacing: 0.18px;
+    letter-spacing: 0;
     color: var(--text);
     background: var(--bg);
     font-synthesis: none;
@@ -39,14 +40,11 @@ export const GlobalStyles = createGlobalStyle`
 
   body {
     margin: 0;
+    background: var(--bg);
   }
 
   #root {
-    width: 1126px;
-    max-width: 100%;
-    margin: 0 auto;
-    text-align: center;
-    border-inline: 1px solid var(--border);
+    width: 100%;
     min-height: 100svh;
     display: flex;
     flex-direction: column;
@@ -61,7 +59,7 @@ export const GlobalStyles = createGlobalStyle`
 
   h1 {
     font-size: 56px;
-    letter-spacing: -1.68px;
+    letter-spacing: 0;
     margin: 32px 0;
 
     @media (max-width: 1024px) {
@@ -73,7 +71,7 @@ export const GlobalStyles = createGlobalStyle`
   h2 {
     font-size: 24px;
     line-height: 118%;
-    letter-spacing: -0.24px;
+    letter-spacing: 0;
     margin: 0 0 8px;
 
     @media (max-width: 1024px) {

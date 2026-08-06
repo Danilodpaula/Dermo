@@ -6,7 +6,10 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
+    "dictionary:generate": "node scripts/generate-dictionary.mjs",
+    "dictionary:validate": "node scripts/validate-dictionary.mjs",
     "lint": "eslint .",
+    "test": "npm run dictionary:validate",
     "preview": "vite preview"
   },
   "dependencies": {

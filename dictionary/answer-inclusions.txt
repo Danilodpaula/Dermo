@@ -1,0 +1,3 @@
+# Palavras familiares que devem permanecer no conjunto de respostas.
+amora
+sagaz

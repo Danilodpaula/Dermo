@@ -1,0 +1,2 @@
+# Palavras adicionais aceitas como tentativa, mesmo quando ausentes do corpus.
+dermo

@@ -1,0 +1,15 @@
+import { createAnimatedAssetComponent } from '@shared/animatedAsset'
+
+export const Exclamacao = createAnimatedAssetComponent('Ícones/Exclamação')
+export const Interrogacao = createAnimatedAssetComponent('Ícones/Interrogação')
+export const Estatistica = createAnimatedAssetComponent('Ícones/Estatistica')
+export const DoisPontos = createAnimatedAssetComponent('Ícones/Dois-Pontos')
+export const Relogio = createAnimatedAssetComponent('Ícones/Relógio')
+export const Apagar = createAnimatedAssetComponent('Ícones/Apagar')
+export const Enter = createAnimatedAssetComponent('Ícones/Enter')
+export const Seta = createAnimatedAssetComponent('Ícones/Seta')
+export const CoracaoQuebrado = createAnimatedAssetComponent('Ícones/Coração-Quebrado')
+export const Coracao = createAnimatedAssetComponent('Ícones/Coração')
+export const Gear = createAnimatedAssetComponent('Ícones/Gear')
+export const SomMutado = createAnimatedAssetComponent('Ícones/Som-Mutado')
+export const Som = createAnimatedAssetComponent('Ícones/Som')
