@@ -1,3 +1,4 @@
-import ambientTrack from './World Map - Déchire la Toile - Lorien Testard (youtube).mp3'
+// Tracks are local-only (gitignored); without one the game simply runs silent.
+const tracks = import.meta.glob<string>('./*.{mp3,ogg,wav}', { eager: true, import: 'default' })
 
-export { ambientTrack }
+export const ambientTrack: string | undefined = Object.values(tracks)[0]

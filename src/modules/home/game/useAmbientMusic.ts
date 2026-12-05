@@ -22,6 +22,10 @@ export function useAmbientMusic(shouldPlay: boolean) {
   const audioRef = useRef<HTMLAudioElement | null>(null)
 
   useEffect(() => {
+    if (!ambientTrack) {
+      return
+    }
+
     const audio = new Audio(ambientTrack)
 
     audio.loop = true

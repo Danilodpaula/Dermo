@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Music tracks stay local (licensed audio is not redistributed)
+src/music/*.mp3
+src/music/*.ogg
+src/music/*.wav
